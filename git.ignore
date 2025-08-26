@@ -1,0 +1,24 @@
+# Bytecode / temporäre Python-Dateien
+__pycache__/
+*.pyc
+
+# Editor & Systemdateien
+.DS_Store
+.vscode/
+
+# Virtuelle Umgebungen
+venv/
+env/
+
+# Modell-Ausgaben und Trainingsverzeichnisse (nicht in Git)
+model-*/
+train_*/
+
+# Große Daten oder sensible Infos (optional)
+*.pkl
+*.joblib
+*.log
+
+# Optional: SHAP Visualisierungen / Matplotlib-Plots
+*.png
+*.svg
